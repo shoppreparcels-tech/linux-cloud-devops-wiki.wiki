@@ -3,6 +3,7 @@
 yum list installed | grep "panthom" 
 yum list installed | grep "bz" 
 
+sudo yum install bzip2
 
 $ sudo yum install glibc fontconfig freetype freetype-devel fontconfig-devel wget bzip2
 $ wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-x86_64.tar.bz2

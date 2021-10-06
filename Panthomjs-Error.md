@@ -35,3 +35,7 @@ sudo npm install phantomjs-prebuilt -g --force
 
 
 ````
+
+
+
+Refer here (https://www.liquidweb.com/kb/how-to-install-phantomjs-on-centos-7/)

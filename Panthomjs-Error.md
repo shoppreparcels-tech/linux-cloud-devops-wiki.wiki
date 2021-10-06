@@ -48,7 +48,7 @@ sudo chown -R pulse:pulse phantomjs/
 
 ````
 
-
+#### pm2 reload service  and check pdf loading or not
 
 Refer here (https://www.liquidweb.com/kb/how-to-install-phantomjs-on-centos-7/)
 

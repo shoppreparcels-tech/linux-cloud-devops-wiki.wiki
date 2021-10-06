@@ -51,3 +51,5 @@ sudo chown -R pulse:pulse phantomjs/
 
 
 Refer here (https://www.liquidweb.com/kb/how-to-install-phantomjs-on-centos-7/)
+
+Error Screentshot reference (https://docs.google.com/document/d/1pQWPb-ZJmGULso6R7n8HfG7bALKqOIvKfpSWY7-gYQU/edit)

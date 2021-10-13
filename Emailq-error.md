@@ -33,4 +33,4 @@ npm i -g maildev && maildev`
 pm2 reload email
 Pm2 log emailq
 
-[refer here](https://docs.google.com/document/d/1UDai3kCzItQtYcUiVLea5u1lfvw4CEK7LILHnvldUL0/edit)
+(https://docs.google.com/document/d/1UDai3kCzItQtYcUiVLea5u1lfvw4CEK7LILHnvldUL0/edit)
